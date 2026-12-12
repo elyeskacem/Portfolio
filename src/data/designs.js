@@ -117,7 +117,7 @@ const designs = [
     description:
       "I worked on this during the event of Télévision Tunisienne (Wataniya TV) for the famous Tunisian series Khotab Al Beb: a traditional Tunisian house rebuilt in 3D, from the studded wooden door under its horseshoe arch to the skylit courtyard with marble columns, carved plaster arches and patterned tile walls.",
     cover: TUN_ARCHES,
-    images: [TUN_COURTYARD, TUN_ANGLE, TUN_ARCHES, TUN_WALL, TUN_GALLERY, TUN_ROOM, TUN_DOOR],
+    images: [TUN_COURTYARD, TUN_ANGLE, TUN_WALL, TUN_GALLERY, TUN_ROOM, TUN_DOOR],
     link: "https://lnkd.in/p/eRPJr4JJ",
     featured: true,
   },
@@ -129,7 +129,7 @@ const designs = [
     description:
       "From the same Télévision Tunisienne (Wataniya TV) event, this time for the series Choufli Hal: the interior of Slimen's house rebuilt in 3D, from the living room and dining table to the hallway and the kitchen.",
     cover: SLIMEN_ANGLE,
-    images: [SLIMEN_WIDE, SLIMEN_ANGLE, SLIMEN_HALL, SLIMEN_KITCHEN, SLIMEN_SOFA],
+    images: [SLIMEN_WIDE, SLIMEN_HALL, SLIMEN_KITCHEN, SLIMEN_SOFA],
     link: "https://lnkd.in/p/ebE6NvAB",
     featured: true,
   },
