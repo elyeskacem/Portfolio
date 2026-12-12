@@ -47,8 +47,12 @@ export const useScrub = (count) => {
 
 /* ---------------- card media ---------------- */
 
-export const Media = ({ images, title, view, ratio = "4 / 3", scrub, emptyLabel = "In production" }) => (
+export const Media = ({ images, title, view, ratio = "4 / 3", scrub, cover, emptyLabel = "In production" }) => (
   <Figure $ratio={ratio} {...scrub}>
+    {/* optional resting image, shown until the pointer is over the card (view < 0) */}
+    {cover && (
+      <img src={cover} alt={title} loading="lazy" className={view < 0 ? "on" : ""} />
+    )}
     {images.length ? (
       images.map((src, i) => (
         <img

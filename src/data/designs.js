@@ -22,6 +22,8 @@
      year        : string, shown next to the title
      description : one or two sentences, shown in the lightbox
      images      : list of imported images (angles), first = cover
+     cover       : optional resting image; the card shows it until hovered,
+                   then turns through `images` from the first one
      link        : optional external link (LinkedIn, ArtStation, YouTube...)
      featured    : true = wide 16:9 card (good for landscape renders)
 ------------------------------------------------------------------ */
@@ -114,7 +116,8 @@ const designs = [
     year: "2026",
     description:
       "I worked on this during the event of Télévision Tunisienne (Wataniya TV) for the famous Tunisian series Khotab Al Beb: a traditional Tunisian house rebuilt in 3D, from the studded wooden door under its horseshoe arch to the skylit courtyard with marble columns, carved plaster arches and patterned tile walls.",
-    images: [TUN_ARCHES, TUN_COURTYARD, TUN_ANGLE, TUN_WALL, TUN_GALLERY, TUN_ROOM, TUN_DOOR],
+    cover: TUN_ARCHES,
+    images: [TUN_COURTYARD, TUN_ANGLE, TUN_ARCHES, TUN_WALL, TUN_GALLERY, TUN_ROOM, TUN_DOOR],
     link: "https://lnkd.in/p/eRPJr4JJ",
     featured: true,
   },
@@ -125,7 +128,8 @@ const designs = [
     year: "2026",
     description:
       "From the same Télévision Tunisienne (Wataniya TV) event, this time for the series Choufli Hal: the interior of Slimen's house rebuilt in 3D, from the living room and dining table to the hallway and the kitchen.",
-    images: [SLIMEN_ANGLE, SLIMEN_WIDE, SLIMEN_HALL, SLIMEN_KITCHEN, SLIMEN_SOFA],
+    cover: SLIMEN_ANGLE,
+    images: [SLIMEN_WIDE, SLIMEN_ANGLE, SLIMEN_HALL, SLIMEN_KITCHEN, SLIMEN_SOFA],
     link: "https://lnkd.in/p/ebE6NvAB",
     featured: true,
   },
@@ -136,9 +140,10 @@ const designs = [
     year: "2026",
     description:
       "Also for Choufli Hal at the Télévision Tunisienne (Wataniya TV) event: Slimen's office rebuilt in 3D, with his desk and library, the reception and waiting room, and views through the hallways and staircase of the building.",
+    cover: SLIMEN_CORRIDOR,
     images: [
-      SLIMEN_CORRIDOR, SLIMEN_DESK, SLIMEN_SEATING, SLIMEN_RECEPTION,
-      SLIMEN_RECEPTION_ANGLE, SLIMEN_WAITING, SLIMEN_STAIRS,
+      SLIMEN_DESK, SLIMEN_SEATING, SLIMEN_RECEPTION, SLIMEN_RECEPTION_ANGLE,
+      SLIMEN_WAITING, SLIMEN_STAIRS, SLIMEN_CORRIDOR,
     ],
     link: "https://lnkd.in/p/e2vZvTQk",
     featured: true,

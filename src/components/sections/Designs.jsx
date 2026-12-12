@@ -16,6 +16,17 @@ const DesignCard = ({ item, index, onOpen }) => {
   const tilt = useTilt({ max: 6, scale: 1.01, disabled: !fine });
   const images = imagesOf(item);
   const { view, scrub } = useScrub(images.length);
+  // with a `cover`, the card rests on it and switches to the angles on hover
+  const [hovering, setHovering] = useState(false);
+  const shownView = item.cover && !hovering ? -1 : view;
+  const hoverScrub = {
+    onMouseEnter: () => setHovering(true),
+    onMouseMove: scrub.onMouseMove,
+    onMouseLeave: (e) => {
+      scrub.onMouseLeave(e);
+      setHovering(false);
+    },
+  };
 
   const open = () => onOpen(index, view);
 
@@ -32,8 +43,9 @@ const DesignCard = ({ item, index, onOpen }) => {
       <Media
         images={images}
         title={item.title}
-        view={view}
-        scrub={scrub}
+        view={shownView}
+        scrub={hoverScrub}
+        cover={item.cover}
         ratio={item.featured ? "16 / 9" : "4 / 3"}
       />
 
