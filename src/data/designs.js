@@ -56,6 +56,34 @@ import GOLF_REAR_CLOSE from "../assets/images/3d/golf6-1.jpg";
 import GOLF_REAR from "../assets/images/3d/golf6-4.jpg";
 import GOLF_DETAIL from "../assets/images/3d/golf6-3.jpg";
 
+// Tunisian House — courtyard front, courtyard angle, arches close-up,
+// tiled wall, side gallery, long room, entrance door
+import TUN_COURTYARD from "../assets/images/3d/tunisian-house-1.jpg";
+import TUN_ANGLE from "../assets/images/3d/tunisian-house-2.jpg";
+import TUN_ARCHES from "../assets/images/3d/tunisian-house-3.jpg";
+import TUN_WALL from "../assets/images/3d/tunisian-house-4.jpg";
+import TUN_GALLERY from "../assets/images/3d/tunisian-house-5.jpg";
+import TUN_ROOM from "../assets/images/3d/tunisian-house-6.jpg";
+import TUN_DOOR from "../assets/images/3d/tunisian-house-7.jpg";
+
+// Slimen's House (Choufli Hal) — living and dining wide, second angle,
+// hallway, kitchen, sofa close-up
+import SLIMEN_WIDE from "../assets/images/3d/choufli-hal-1.jpg";
+import SLIMEN_ANGLE from "../assets/images/3d/choufli-hal-2.jpg";
+import SLIMEN_HALL from "../assets/images/3d/choufli-hal-3.jpg";
+import SLIMEN_KITCHEN from "../assets/images/3d/choufli-hal-4.jpg";
+import SLIMEN_SOFA from "../assets/images/3d/choufli-hal-5.jpg";
+
+// Slimen's Office (Choufli Hal) — desk, seating corner, reception,
+// reception angle, waiting room, building hallways
+import SLIMEN_DESK from "../assets/images/3d/choufli-hal-6.jpg";
+import SLIMEN_SEATING from "../assets/images/3d/choufli-hal-7.jpg";
+import SLIMEN_RECEPTION from "../assets/images/3d/choufli-hal-8.jpg";
+import SLIMEN_RECEPTION_ANGLE from "../assets/images/3d/choufli-hal-9.jpg";
+import SLIMEN_WAITING from "../assets/images/3d/choufli-hal-10.jpg";
+import SLIMEN_STAIRS from "../assets/images/3d/choufli-hal-11.jpg";
+import SLIMEN_CORRIDOR from "../assets/images/3d/choufli-hal-12.jpg";
+
 const designs = [
   {
     title: "Volkswagen Golf 6",
@@ -77,6 +105,42 @@ const designs = [
       "My first complete 3D model: the 1996 Opel Vectra B that has been in the family since 1997. Modelled, textured and lit from scratch in Blender — a piece of personal history rebuilt polygon by polygon.",
     images: [OPEL_FRONT, OPEL_REAR, OPEL_SIDE, OPEL_TOP],
     link: "https://www.linkedin.com/posts/elyeskacem_blender-3d-modeling-activity-7231215850496655361-Pels",
+    featured: true,
+  },
+  {
+    title: "Traditional Tunisian House",
+    category: "Environment",
+    software: ["Blender"],
+    year: "2026",
+    description:
+      "I worked on this during the event of Télévision Tunisienne (Wataniya TV) for the famous Tunisian series Khotab Al Beb: a traditional Tunisian house rebuilt in 3D, from the studded wooden door under its horseshoe arch to the skylit courtyard with marble columns, carved plaster arches and patterned tile walls.",
+    images: [TUN_COURTYARD, TUN_ANGLE, TUN_ARCHES, TUN_WALL, TUN_GALLERY, TUN_ROOM, TUN_DOOR],
+    link: "https://lnkd.in/p/eRPJr4JJ",
+    featured: true,
+  },
+  {
+    title: "Slimen's House · Choufli Hal",
+    category: "Environment",
+    software: ["Blender"],
+    year: "2026",
+    description:
+      "From the same Télévision Tunisienne (Wataniya TV) event, this time for the series Choufli Hal: the interior of Slimen's house rebuilt in 3D, from the living room and dining table to the hallway and the kitchen.",
+    images: [SLIMEN_WIDE, SLIMEN_ANGLE, SLIMEN_HALL, SLIMEN_KITCHEN, SLIMEN_SOFA],
+    link: "https://lnkd.in/p/ebE6NvAB",
+    featured: true,
+  },
+  {
+    title: "Slimen's Office · Choufli Hal",
+    category: "Environment",
+    software: ["Blender"],
+    year: "2026",
+    description:
+      "Also for Choufli Hal at the Télévision Tunisienne (Wataniya TV) event: Slimen's office rebuilt in 3D, with his desk and library, the reception and waiting room, and views through the hallways and staircase of the building.",
+    images: [
+      SLIMEN_DESK, SLIMEN_SEATING, SLIMEN_RECEPTION, SLIMEN_RECEPTION_ANGLE,
+      SLIMEN_WAITING, SLIMEN_STAIRS, SLIMEN_CORRIDOR,
+    ],
+    link: "https://lnkd.in/p/e2vZvTQk",
     featured: true,
   },
   {
