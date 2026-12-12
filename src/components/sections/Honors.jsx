@@ -115,13 +115,18 @@ const Timeline = styled.div`
 
 const Row = styled.div`
   display: grid;
-  grid-template-columns: 1fr auto 1fr;
+  /* minmax(0, 1fr), not 1fr: a plain 1fr track can't shrink below its
+     content's min-content width, and Safari measures the line-clamped
+     paragraph (display: -webkit-box) at its full one-line width. On phones
+     that pushed the cards past the right edge of the screen. */
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   align-items: center;
   gap: 1.4rem;
 
   > div:first-child {
     grid-column: ${(p) => (p.$side === "left" ? 1 : 3)};
     grid-row: 1;
+    min-width: 0;
   }
 
   > div:last-child {
@@ -130,7 +135,7 @@ const Row = styled.div`
   }
 
   @media (max-width: 860px) {
-    grid-template-columns: auto 1fr;
+    grid-template-columns: auto minmax(0, 1fr);
     gap: 1rem;
 
     > div:first-child {
@@ -180,6 +185,8 @@ const Marker = styled.div`
 const Card = styled.div`
   display: flex;
   flex-direction: column;
+  min-width: 0;
+  max-width: 100%;
   border-radius: var(--radius);
   border: 1px solid var(--border);
   background: var(--surface);
@@ -246,6 +253,12 @@ const Card = styled.div`
       color: var(--accent);
       font-size: 0.78rem;
       letter-spacing: 0.04em;
+    }
+
+    h3,
+    small,
+    p {
+      overflow-wrap: anywhere;
     }
 
     p {
