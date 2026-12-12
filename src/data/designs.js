@@ -143,7 +143,7 @@ const designs = [
     cover: SLIMEN_CORRIDOR,
     images: [
       SLIMEN_DESK, SLIMEN_SEATING, SLIMEN_RECEPTION, SLIMEN_RECEPTION_ANGLE,
-      SLIMEN_WAITING, SLIMEN_STAIRS, SLIMEN_CORRIDOR,
+      SLIMEN_WAITING, SLIMEN_STAIRS,
     ],
     link: "https://lnkd.in/p/e2vZvTQk",
     featured: true,
