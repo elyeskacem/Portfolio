@@ -17,8 +17,17 @@ import FPGGJ2025 from "../assets/images/FPGGJ2025.jpg";
 import CSJAM from "../assets/images/CSJAM.jpg";
 import HACKTHEHERITAGE from "../assets/images/HackTheHeritage.jpg";
 import WT from "../assets/images/wt hack.jpg";
+import AAAGAMINGFEST from "../assets/images/AAAGamingFest.jpg";
 
 const honors = [
+  {
+    place: "1st Prize",
+    event: "AAA Gaming Fest Tunis",
+    year: "2026",
+    title: "1st Prize at AAA Gaming Fest 2026",
+    img: AAAGAMINGFEST,
+    disc: "Our team won first place in the 24-hour [IN]Visibles Hackathon at AAA Gaming Fest 2026 in Tunis, the first Arab video games festival, organized by Createc, ALECSO and TICDCE. The challenge was to use generative AI to bring historical figures to life as interactive digital characters.",
+  },
   {
     place: "1st Prize",
     event: "Hack The Heritage Hackathon",
