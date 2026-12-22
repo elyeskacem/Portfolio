@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "./static/css/main.cd19d665.css",
-    "main.js": "./static/js/main.1ee6eb64.js",
+    "main.js": "./static/js/main.7136acd6.js",
     "static/media/Screenshot 2026-09-24 211610.png": "./static/media/Screenshot 2026-09-24 211610.30a9fe8cbbb5d3696595.png",
     "static/media/Screenshot 2026-09-24 223852.png": "./static/media/Screenshot 2026-09-24 223852.b4eb8dd37c4e5477166b.png",
     "static/media/major2024.jpg": "./static/media/major2024.ee2b8b9ff325e9f92c5b.jpg",
@@ -33,14 +33,21 @@
     "static/media/tunisian-house-2.jpg": "./static/media/tunisian-house-2.572a666befdb598cf14e.jpg",
     "static/media/vrspace.jpg": "./static/media/vrspace.4632254117091a5dc6e8.jpg",
     "static/media/FPGGJ2025.jpg": "./static/media/FPGGJ2025.0e7fde08762c488ad613.jpg",
+    "static/media/03-jumpsuit.jpg": "./static/media/03-jumpsuit.21eb4c58045d84b566ea.jpg",
+    "static/media/01-showroom.jpg": "./static/media/01-showroom.12262a522996a707fafe.jpg",
     "static/media/Simulate Trading.jpg": "./static/media/Simulate Trading.d571f6c489a471f1bbba.jpg",
+    "static/media/02-lanyard.jpg": "./static/media/02-lanyard.976ec05ed06dd96afc74.jpg",
     "static/media/otc avaxia.jpg": "./static/media/otc avaxia.97ada126f50d5c7f665e.jpg",
+    "static/media/05-bursting-test.jpg": "./static/media/05-bursting-test.dbaccc433d6191c26a53.jpg",
     "static/media/tunisian-house-6.jpg": "./static/media/tunisian-house-6.dd02b74f7fbb584b54cc.jpg",
     "static/media/arshoot.jpg": "./static/media/arshoot.a6bdf4b5b1c558d07415.jpg",
     "static/media/WritingHackathon.jpg": "./static/media/WritingHackathon.349d7618d5605d1162b3.jpg",
+    "static/media/06-ph-test.jpg": "./static/media/06-ph-test.466e7da25f211700caae.jpg",
     "static/media/mml.jpg": "./static/media/mml.0ed2e3567ebc6e70bbcb.jpg",
     "static/media/winkid.jpg": "./static/media/winkid.7e513a6c8f115394f6b1.jpg",
     "static/media/tunisian-house-5.jpg": "./static/media/tunisian-house-5.826d9aa629019d184222.jpg",
+    "static/media/04-tensile-test.jpg": "./static/media/04-tensile-test.32288bd8722a3b25f7fc.jpg",
+    "static/media/07-lab-wall.jpg": "./static/media/07-lab-wall.f76d04e7ba7ace972d93.jpg",
     "static/media/choufli-hal-6.jpg": "./static/media/choufli-hal-6.f6682f805e6b7ec333a2.jpg",
     "static/media/ggj.jpg": "./static/media/ggj.778b13fa04fb7f3881e1.jpg",
     "static/media/choufli-hal-12.jpg": "./static/media/choufli-hal-12.c97ec22b8ce9be6ecf8d.jpg",
@@ -82,10 +89,10 @@
     "static/media/opel-vectra-3.jpg": "./static/media/opel-vectra-3.cdb501940d663262cff8.jpg",
     "index.html": "./index.html",
     "main.cd19d665.css.map": "./static/css/main.cd19d665.css.map",
-    "main.1ee6eb64.js.map": "./static/js/main.1ee6eb64.js.map"
+    "main.7136acd6.js.map": "./static/js/main.7136acd6.js.map"
   },
   "entrypoints": [
     "static/css/main.cd19d665.css",
-    "static/js/main.1ee6eb64.js"
+    "static/js/main.7136acd6.js"
   ]
 }
