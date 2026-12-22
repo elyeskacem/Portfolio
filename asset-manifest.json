@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "./static/css/main.cd19d665.css",
-    "main.js": "./static/js/main.7136acd6.js",
+    "main.js": "./static/js/main.828e1a88.js",
     "static/media/Screenshot 2026-09-24 211610.png": "./static/media/Screenshot 2026-09-24 211610.30a9fe8cbbb5d3696595.png",
     "static/media/Screenshot 2026-09-24 223852.png": "./static/media/Screenshot 2026-09-24 223852.b4eb8dd37c4e5477166b.png",
     "static/media/major2024.jpg": "./static/media/major2024.ee2b8b9ff325e9f92c5b.jpg",
@@ -34,7 +34,7 @@
     "static/media/vrspace.jpg": "./static/media/vrspace.4632254117091a5dc6e8.jpg",
     "static/media/FPGGJ2025.jpg": "./static/media/FPGGJ2025.0e7fde08762c488ad613.jpg",
     "static/media/03-jumpsuit.jpg": "./static/media/03-jumpsuit.21eb4c58045d84b566ea.jpg",
-    "static/media/01-showroom.jpg": "./static/media/01-showroom.12262a522996a707fafe.jpg",
+    "static/media/01-showroom.jpg": "./static/media/01-showroom.24d52ea583c5770b5d02.jpg",
     "static/media/Simulate Trading.jpg": "./static/media/Simulate Trading.d571f6c489a471f1bbba.jpg",
     "static/media/02-lanyard.jpg": "./static/media/02-lanyard.976ec05ed06dd96afc74.jpg",
     "static/media/otc avaxia.jpg": "./static/media/otc avaxia.97ada126f50d5c7f665e.jpg",
@@ -89,10 +89,10 @@
     "static/media/opel-vectra-3.jpg": "./static/media/opel-vectra-3.cdb501940d663262cff8.jpg",
     "index.html": "./index.html",
     "main.cd19d665.css.map": "./static/css/main.cd19d665.css.map",
-    "main.7136acd6.js.map": "./static/js/main.7136acd6.js.map"
+    "main.828e1a88.js.map": "./static/js/main.828e1a88.js.map"
   },
   "entrypoints": [
     "static/css/main.cd19d665.css",
-    "static/js/main.7136acd6.js"
+    "static/js/main.828e1a88.js"
   ]
 }
