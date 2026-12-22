@@ -73,6 +73,7 @@ const projects = [
     title: "Denyx VR Showroom",
     tags: ["VR", "Simulation"],
     disc: "VR showroom for the startup Denyx: view its recycled denim products up close, then run interactive lab tests for strength and pH.",
+    demo: "https://youtu.be/u_1PkWkmITc",
   },
   {
     images: [
