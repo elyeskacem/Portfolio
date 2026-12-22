@@ -47,10 +47,33 @@ import ESM_WEB_HOME from "../assets/images/Project Stress Management/17755771467
 import ESM_WEB_STUDENTS from "../assets/images/Project Stress Management/1775577137717.jpg";
 import ESM_WEB_RESULTS from "../assets/images/Project Stress Management/1775577099712.jpg";
 
+// Denyx VR Showroom — showroom, the two products, the three lab tests, lab wall
+import DENYX_SHOWROOM from "../assets/images/Denyx/01-showroom.jpg";
+import DENYX_LANYARD from "../assets/images/Denyx/02-lanyard.jpg";
+import DENYX_JUMPSUIT from "../assets/images/Denyx/03-jumpsuit.jpg";
+import DENYX_TENSILE from "../assets/images/Denyx/04-tensile-test.jpg";
+import DENYX_BURSTING from "../assets/images/Denyx/05-bursting-test.jpg";
+import DENYX_PH from "../assets/images/Denyx/06-ph-test.jpg";
+import DENYX_LAB from "../assets/images/Denyx/07-lab-wall.jpg";
+
 // The filter chips above the grid. "All" is added automatically.
 export const projectFilters = ["VR", "AR", "Game", "Simulation", "Web", "3D"];
 
 const projects = [
+  {
+    images: [
+      DENYX_SHOWROOM,
+      DENYX_LANYARD,
+      DENYX_JUMPSUIT,
+      DENYX_TENSILE,
+      DENYX_BURSTING,
+      DENYX_PH,
+      DENYX_LAB,
+    ],
+    title: "Denyx VR Showroom",
+    tags: ["VR", "Simulation"],
+    disc: "VR showroom for the startup Denyx: view its recycled denim products up close, then run interactive lab tests for strength and pH.",
+  },
   {
     images: [
       ESM_CLASSROOM,
